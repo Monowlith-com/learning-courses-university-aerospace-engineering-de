@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" role="img"><title>Zivile Drehflügler und alternative Plattformen im Überblick</title><rect width="760" height="340" fill="white"/><g font-family="sans-serif" fill="#172a3a">
+<text x="400" y="40" font-size="15" text-anchor="middle">Rotierende Tragflächen</text>
+<text x="620" y="40" font-size="15" text-anchor="middle">Statischer Gasauftrieb</text>
+<text x="20" y="86" font-size="17" text-anchor="start">Motor-Starrflügler</text>
+<rect x="380" y="60" width="40" height="40" fill="#cbd5e1" stroke="white"/>
+<text x="400.0" y="88.0" font-size="13" text-anchor="middle">0</text>
+<rect x="600" y="60" width="40" height="40" fill="#cbd5e1" stroke="white"/>
+<text x="620.0" y="88.0" font-size="13" text-anchor="middle">0</text>
+<text x="20" y="144" font-size="17" text-anchor="start">Hubschrauber</text>
+<rect x="380" y="118" width="40" height="40" fill="#45677e" stroke="white"/>
+<text x="400.0" y="146.0" font-size="13" text-anchor="middle" fill="white">1</text>
+<rect x="600" y="118" width="40" height="40" fill="#cbd5e1" stroke="white"/>
+<text x="620.0" y="146.0" font-size="13" text-anchor="middle">0</text>
+<text x="20" y="202" font-size="17" text-anchor="start">Luftschiff</text>
+<rect x="380" y="176" width="40" height="40" fill="#cbd5e1" stroke="white"/>
+<text x="400.0" y="204.0" font-size="13" text-anchor="middle">0</text>
+<rect x="600" y="176" width="40" height="40" fill="#45677e" stroke="white"/>
+<text x="620.0" y="204.0" font-size="13" text-anchor="middle" fill="white">1</text>
+<text x="20" y="260" font-size="17" text-anchor="start">Segelflugzeug</text>
+<rect x="380" y="234" width="40" height="40" fill="#cbd5e1" stroke="white"/>
+<text x="400.0" y="262.0" font-size="13" text-anchor="middle">0</text>
+<rect x="600" y="234" width="40" height="40" fill="#cbd5e1" stroke="white"/>
+<text x="620.0" y="262.0" font-size="13" text-anchor="middle">0</text>
+<text x="380" y="317" font-size="16" text-anchor="middle">1 = ja · 0 = nein</text>
+</g></svg>
